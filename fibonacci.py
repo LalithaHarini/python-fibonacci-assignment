@@ -1,11 +1,13 @@
-# Version 2: Calculate the Nth Fibonacci number
+# Version 3: Generate Fibonacci numbers within a range
 
-n = int(input("Enter the position (N): "))
+start = int(input("Enter starting position: "))
+end = int(input("Enter ending position: "))
 
 a = 0
 b = 1
 
-for i in range(n):
-    a, b = b, a + b
+for i in range(end + 1):
+    if i >= start:
+        print(a, end=" ")
 
-print("Fibonacci number at position", n, ":", a)
+    a, b = b, a + b
