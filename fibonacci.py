@@ -1,15 +1,11 @@
+# Version 2: Calculate the Nth Fibonacci number
 
-# Version 1: Generate first 30 Fibonacci numbers
+n = int(input("Enter the position (N): "))
 
 a = 0
 b = 1
 
-fibonacci = []
-
-for i in range(30):
-    fibonacci.append(a)
-
+for i in range(n):
     a, b = b, a + b
 
-print("First 30 Fibonacci numbers:")
-print(", ".join(map(str, fibonacci)))
+print("Fibonacci number at position", n, ":", a)
